@@ -1,0 +1,26 @@
+# 실제 교통자료 및 대용량 원천자료
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.shp
+*.shx
+*.dbf
+*.prj
+*.geojson
+*.gpkg
+*.pdf
+
+# 비밀정보: 인증키, 환경변수
+.env
+.env.*
+*.key
+*secrets*
+
+# Colab/노트북 임시 출력 및 캐시
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+outputs/
+data/
